@@ -41,7 +41,6 @@ Open PowerShell in the repository root:
 
 ```powershell
 cd part-a-product-page
-
 npm install
 npm run dev
 ```
@@ -153,60 +152,62 @@ Do not commit your actual `.env` file or API key.
 
 ## Project Structure
 
+```text
 gutbasket-assignment/
 ├── ai-logs/
-│ ├── INDEX.md
-│ ├── 01-assignment-intake-and-setup.md
-│ ├── 02-gemini-setup-and-baseline.md
-│ ├── 03-retrieval-development.md
-│ ├── 04-optimized-implementation-and-first-evaluation.md
-│ ├── 05-evaluation-review-prompt-fix-and-regression.md
-│ ├── 06-performance-and-cost-analysis.md
-│ ├── 07-ai-review-and-technical-decisions.md
-│ └── 08-final-review-and-open-items.md
+│   ├── INDEX.md
+│   ├── 01-assignment-intake-and-setup.md
+│   ├── 02-gemini-setup-and-baseline.md
+│   ├── 03-retrieval-development.md
+│   ├── 04-optimized-implementation-and-first-evaluation.md
+│   ├── 05-evaluation-review-prompt-fix-and-regression.md
+│   ├── 06-performance-and-cost-analysis.md
+│   ├── 07-ai-review-and-technical-decisions.md
+│   └── 08-final-review-and-open-items.md
 ├── part-a-product-page/
-│ ├── public/
-│ │ └── favicon.svg
-│ ├── src/
-│ │ ├── components/
-│ │ │ ├── OfferBanner.jsx
-│ │ │ └── ProductPage.jsx
-│ │ ├── data/
-│ │ │ ├── classic.json
-│ │ │ ├── hazelnut.json
-│ │ │ └── offer.json
-│ │ ├── App.jsx
-│ │ ├── App.css
-│ │ ├── index.css
-│ │ └── main.jsx
-│ ├── index.html
-│ ├── package.json
-│ ├── package-lock.json
-│ ├── vite.config.js
-│ ├── eslint.config.js
-│ └── README.md
+│   ├── public/
+│   │   └── favicon.svg
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── OfferBanner.jsx
+│   │   │   └── ProductPage.jsx
+│   │   ├── data/
+│   │   │   ├── classic.json
+│   │   │   ├── hazelnut.json
+│   │   │   └── offer.json
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── vite.config.js
+│   ├── eslint.config.js
+│   └── README.md
 ├── part-b-brew-buddy/
-│ ├── eval/
-│ │ ├── baseline_review.md
-│ │ ├── cost_comparison.md
-│ │ ├── expected.md
-│ │ ├── optimized_review.md
-│ │ └── questions.txt
-│ ├── kb/
-│ │ └── [15 knowledge-base JSON files]
-│ ├── baseline.py
-│ ├── optimized.py
-│ ├── compare_results.py
-│ ├── review_results.py
-│ ├── test_gemini.py
-│ ├── results_baseline.json
-│ ├── results_optimized.json
-│ ├── requirements.txt
-│ └── .env.example
+│   ├── eval/
+│   │   ├── baseline_review.md
+│   │   ├── cost_comparison.md
+│   │   ├── expected.md
+│   │   ├── optimized_review.md
+│   │   └── questions.txt
+│   ├── kb/
+│   │   └── [15 knowledge-base JSON files]
+│   ├── baseline.py
+│   ├── optimized.py
+│   ├── compare_results.py
+│   ├── review_results.py
+│   ├── test_gemini.py
+│   ├── results_baseline.json
+│   ├── results_optimized.json
+│   ├── requirements.txt
+│   └── .env.example
 ├── AGENTS.md
 ├── AI_NOTES.md
 ├── .gitignore
 └── README.md
+```
 
 ## AI Usage
 
@@ -237,7 +238,3 @@ The `ai-logs/` directory contains eight session logs reconstructed from the avai
 - Improve retrieval coverage and multilingual intent handling.
 - Add regression tests for unsupported and ambiguous questions.
 - Reassess response quality and latency after retrieval improvements.
-
-```
-
-```
