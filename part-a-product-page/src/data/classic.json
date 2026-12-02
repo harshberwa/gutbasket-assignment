@@ -1,0 +1,72 @@
+{
+	"id": "daily-brew-classic",
+	"name": "Daily Brew Classic Cold Brew",
+	"subtitle": "Smooth, refreshing coffee brewed slowly for a naturally mellow taste.",
+	"packSize": "200 ml × 6 pack",
+	"price": 540,
+	"mrp": 600,
+	"currency": "INR",
+	"badge": "Bestseller",
+	"benefits": [
+		{
+			"title": "Smooth & Refreshing",
+			"description": "Slow-brewed for a mellow coffee taste with less perceived bitterness."
+		},
+		{
+			"title": "Ready to Enjoy",
+			"description": "Convenient bottled cold brew for your everyday coffee moments."
+		},
+		{
+			"title": "Made for Coffee Lovers",
+			"description": "A rich coffee experience you can enjoy at home, work or on the go."
+		}
+	],
+	"ingredients": ["Water", "100% Arabica coffee"],
+	"serving": [
+		"Shake gently before opening.",
+		"Pour chilled into a glass.",
+		"Enjoy as is, or add milk and ice according to your preference."
+	],
+	"faqs": [
+		{
+			"question": "What is included in this pack?",
+			"answer": "This pack contains 6 bottles of Daily Brew Classic Cold Brew, each with 200 ml of coffee."
+		},
+		{
+			"question": "How should I serve it?",
+			"answer": "Serve chilled. You can enjoy it directly or add milk and ice according to your preference."
+		},
+		{
+			"question": "How should I store the bottles?",
+			"answer": "Keep the bottles refrigerated. Once opened, consume within 7 days."
+		},
+		{
+			"question": "Does it contain added sugar?",
+			"answer": "This product's listed ingredients are water and Arabica coffee. No added sugar is listed."
+		}
+	],
+	"reviews": {
+		"averageRating": 4.6,
+		"totalReviews": 128,
+		"items": [
+			{
+				"name": "Aarav",
+				"rating": 5,
+				"title": "Really smooth coffee",
+				"comment": "Refreshing taste and very convenient for busy mornings."
+			},
+			{
+				"name": "Meera",
+				"rating": 4,
+				"title": "Great chilled coffee",
+				"comment": "Enjoyed it with ice. The flavour is smooth and pleasant."
+			},
+			{
+				"name": "Rohan",
+				"rating": 5,
+				"title": "Good value pack",
+				"comment": "The six-bottle pack is handy to keep in the fridge."
+			}
+		]
+	}
+}

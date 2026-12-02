@@ -1,0 +1,5 @@
+{
+	"id": "kb-015",
+	"topic": "orders",
+	"text": "If a customer reports a payment deduction but has not received an order confirmation, ask them to contact the support team with their payment reference and transaction details. Never request their password, PIN or OTP."
+}

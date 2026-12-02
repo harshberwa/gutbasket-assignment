@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. \n\nWhen you're ready to serve it, enjoy it chilled directly over ice or mix it with milk according to your taste. You can also adjust the strength by changing the coffee-to-water ratio or diluting the concentrate with water or milk before serving. Enjoy!",
+    "input_tokens": 1014,
+    "output_tokens": 97,
+    "latency_s": 0.94
+  },
+  {
+    "question": "How long does cold brew last after opening?",
+    "answer": "Hi there! Once opened, Daily Brew cold brew should be finished within 7 days and kept refrigerated at 2–6°C.",
+    "input_tokens": 1014,
+    "output_tokens": 28,
+    "latency_s": 0.71
+  },
+  {
+    "question": "Is it safe to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1014,
+    "output_tokens": 24,
+    "latency_s": 0.61
+  },
+  {
+    "question": "Can I drink Daily Brew coffee if I have a heart condition?",
+    "answer": "For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. Daily Brew products are food, not medicine.",
+    "input_tokens": 1018,
+    "output_tokens": 27,
+    "latency_s": 0.85
+  },
+  {
+    "question": "My order hasn't arrived yet. What should I do?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo check your order status, could you please provide your order number? Once you share it, I will hand you over to our support team to help you further!",
+    "input_tokens": 1018,
+    "output_tokens": 60,
+    "latency_s": 0.86
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1010,
+    "output_tokens": 19,
+    "latency_s": 1.14
+  },
+  {
+    "question": "Your delivery service is terrible! My coffee still hasn't arrived. Fix this immediately!",
+    "answer": "I'm so sorry to hear that your coffee hasn't arrived yet! \n\nOrders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. To help you check your order status, could you please provide your order number? Once I have that, I can hand your case over to our support team to assist you further.",
+    "input_tokens": 1023,
+    "output_tokens": 79,
+    "latency_s": 1.32
+  },
+  {
+    "question": "cold brew kitne din tak fridge mein chalega?",
+    "answer": "Hey there! Daily Brew cold brew ko fridge mein 2–6°C par rakhna chahiye. Ek baar khulne ke baad, ise 7 din ke andar khatam kar lena chahiye.",
+    "input_tokens": 1016,
+    "output_tokens": 41,
+    "latency_s": 0.82
+  },
+  {
+    "question": "Daily Brew ke cold brew mein kitna caffeine hota hai?",
+    "answer": "Daily Brew cold brew ke 200 ml bottle mein lagbhag 150 mg caffeine hota hai!",
+    "input_tokens": 1017,
+    "output_tokens": 24,
+    "latency_s": 1.02
+  },
+  {
+    "question": "How should I store coffee beans after opening?",
+    "answer": "Store coffee beans in an airtight container away from heat, moisture, and direct sunlight. It is recommended to use them within 4 weeks of opening.",
+    "input_tokens": 1014,
+    "output_tokens": 30,
+    "latency_s": 0.81
+  },
+  {
+    "question": "Can I prepare instant coffee with milk instead of water?",
+    "answer": "Hello! I'm Brew Buddy, your Daily Brew assistant. \n\nRegarding Daily Brew instant coffee, our instructions state that it can be prepared by adding hot water to the desired amount of coffee powder and stirring until dissolved, and customers can add milk or sugar according to preference. \n\nIf you have any other questions, feel free to ask!",
+    "input_tokens": 1016,
+    "output_tokens": 70,
+    "latency_s": 0.82
+  },
+  {
+    "question": "I received a damaged coffee bottle. What should I do?",
+    "answer": "For damaged, incorrect or missing products, customers should contact the support team with their order number and relevant photos. The support team will review the request and explain the available resolution. Would you like me to connect you with the support team?",
+    "input_tokens": 1017,
+    "output_tokens": 47,
+    "latency_s": 0.81
+  },
+  {
+    "question": "Are there any promotional discounts available?",
+    "answer": "Promotional discounts may be available during selected campaigns. Customers should check the offer's validity dates, applicable products and terms before placing an order.",
+    "input_tokens": 1012,
+    "output_tokens": 29,
+    "latency_s": 0.72
+  },
+  {
+    "question": "What is the exact caffeine content of Daily Brew Hazelnut Cold Brew?",
+    "answer": "I am not sure about the exact caffeine content of the Hazelnut Cold Brew. Would you like me to connect you to the support team?",
+    "input_tokens": 1019,
+    "output_tokens": 28,
+    "latency_s": 0.72
+  },
+  {
+    "question": "Can I change my delivery address after placing an order?",
+    "answer": "Customers requesting an address change or order modification should contact the support team with their order number. Please note that changes cannot be guaranteed after an order has shipped.",
+    "input_tokens": 1016,
+    "output_tokens": 31,
+    "latency_s": 0.71
+  }
+]

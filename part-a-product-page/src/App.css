@@ -1,0 +1,15 @@
+#root {
+	width: 100%;
+	min-height: 100vh;
+}
+
+.app {
+	width: 100%;
+	min-height: 100vh;
+	background: #faf6ef;
+}
+
+::selection {
+	background: #b77945;
+	color: #fffaf2;
+}

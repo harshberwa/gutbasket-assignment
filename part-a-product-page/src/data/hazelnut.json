@@ -1,0 +1,72 @@
+{
+	"id": "daily-brew-hazelnut",
+	"name": "Daily Brew Hazelnut Cold Brew",
+	"subtitle": "Smooth cold brew with a gentle hazelnut-inspired flavour.",
+	"packSize": "200 ml × 6 pack",
+	"price": 570,
+	"mrp": 630,
+	"currency": "INR",
+	"badge": "Flavoured Coffee",
+	"benefits": [
+		{
+			"title": "Smooth Coffee Taste",
+			"description": "Slow-brewed coffee with a mellow and refreshing flavour."
+		},
+		{
+			"title": "Hazelnut Notes",
+			"description": "A gentle hazelnut-inspired flavour for a different coffee experience."
+		},
+		{
+			"title": "Ready to Enjoy",
+			"description": "Convenient bottled coffee for home, work or on the go."
+		}
+	],
+	"ingredients": ["Water", "Coffee", "Natural hazelnut flavour"],
+	"serving": [
+		"Shake gently before opening.",
+		"Serve chilled over ice.",
+		"Add milk if you prefer a creamier coffee."
+	],
+	"faqs": [
+		{
+			"question": "What is included in this pack?",
+			"answer": "This pack contains 6 bottles of Daily Brew Hazelnut Cold Brew, each with 200 ml of coffee."
+		},
+		{
+			"question": "Does it have a hazelnut flavour?",
+			"answer": "Yes, it is presented as a cold brew with a gentle hazelnut-inspired flavour."
+		},
+		{
+			"question": "How should I serve it?",
+			"answer": "Serve chilled over ice. You can also add milk according to your preference."
+		},
+		{
+			"question": "How should I store it?",
+			"answer": "Keep the bottles refrigerated. Once opened, consume within 7 days."
+		}
+	],
+	"reviews": {
+		"averageRating": 4.5,
+		"totalReviews": 86,
+		"items": [
+			{
+				"name": "Anaya",
+				"rating": 5,
+				"title": "Loved the flavour",
+				"comment": "A nice change from regular cold brew."
+			},
+			{
+				"name": "Kabir",
+				"rating": 4,
+				"title": "Smooth and refreshing",
+				"comment": "Tastes good when served chilled."
+			},
+			{
+				"name": "Diya",
+				"rating": 5,
+				"title": "Convenient coffee pack",
+				"comment": "Easy to keep in the fridge and enjoy anytime."
+			}
+		]
+	}
+}
